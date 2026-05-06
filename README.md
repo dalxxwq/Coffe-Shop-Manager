@@ -33,11 +33,7 @@ No external libraries are required.
 
 ## How to Run
 
-Open the project folder:
-
-```powershell
-cd "E:\self-development\week7\Coffe Shop Manager"
-```
+Open the project folder
 
 Run the program:
 
